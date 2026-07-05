@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <title>Sejarah Interaktif</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body{
+            scroll-behavior:smooth;
+        }
+        .hero{
+            background:#fd0d0d;
+            color border-left: unset;
+            padding:80px 20px;
+            text-align:center;
+        }
+        section{
+            padding:60px 20px;
+        }
+        footer{
+            background:#212529;
+            color:white;
+            text-align:center;
+            padding:20px;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+<div class="container">
+<a class="navbar-brand" href="#">SejarahKu</a>
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+<li class="nav-item"><a class="nav-link"href="#kompetensi">kompetensi</a></li>
+<li class="nav-item"><a class="nav-link" href="#gambar">gambar</a></li>
+<li class="nav-item"><a class="nav-link" href="#materi">Materi</a></li>
+<li class="nav-item"><a class="nav-link" href="#timeline">Timeline</a></li>
+<li class="nav-item"><a class="nav-link" href="#video">Video</a></li>
+<li class="nav-item"><a class="nav-link" href="#kuis">Kuis</a></li>
+<li class="nav-item"><a class="nav-link" href="#profil">Profil</a></li>
+</ul>
+</div>
+</div>
+</nav>
+
+<!-- Hero -->
+<section class="hero" id="home">
+<h1>Sejarah Interaktif  </h1>
+<p>Belajar Sejarah Melalui Gambar, Video, dan Kuis</p>
+<a href="#materi" class="btn btn-light mt-3">Mulai Belajar</a>
+</section>
+
+<!-- Kompetensi -->
+<section id="kompetensi">
+<div class="container">
+<h2>Kompetensi dan Tujuan Pembelajaran</h2>
+<ul>
+<li>Memahami perkembangan kerajaan Hindu-Buddha di Indonesia.</li>
+<li>Menjelaskan peninggalan sejarah.</li>
+<li>Menganalisis pengaruh kerajaan terhadap kehidupan masyarakat.</li>
+</ul>
+</div>
+</section>
+
+<!-- Gambar -->
+<section id="gambar" class="bg-light">
+    <div class="container">
+
+        <h2 class="text-center mb-4">Galeri Gambar Sejarah</h2>
+        <p class="text-center mb-5">
+            Berikut beberapa gambar peninggalan dan kerajaan Hindu-Buddha di Indonesia.
+        </p>
+
+        <div class="row">
+
+            <!-- Gambar 1 -->
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="candi borobudur.jpg" class="card-img-top" alt="Candi Borobudur">
+                    <div class="card-body">
+                        <h5 class="card-title">Candi Borobudur</h5>
+                        <p class="card-text">
+                            Candi Buddha terbesar di dunia yang dibangun pada masa Kerajaan Syailendra.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gambar 2 -->
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="Prambanan.Trimurti.jpg" class="card-img-top" alt="Candi Prambanan">
+                    <div class="card-body">
+                        <h5 class="card-title">Candi Prambanan</h5>
+                        <p class="card-text">
+                            Candi Hindu terbesar di Indonesia yang didedikasikan untuk Trimurti.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gambar 3 -->
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="kerajaan.Majapahit.jpg" class="card-img-top" alt="Majapahit">
+                    <div class="card-body">
+                        <h5 class="card-title">Kerajaan Majapahit</h5>
+                        <p class="card-text">
+                            Kerajaan terbesar di Nusantara yang mencapai puncak kejayaan pada masa Hayam Wuruk.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gambar 4 -->
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="gambar.kutai.jpg" class="card-img-top" alt="Prasasti Yupa">
+                    <div class="card-body">
+                        <h5 class="card-title">Prasasti Yupa</h5>
+                        <p class="card-text">
+                            Peninggalan Kerajaan Kutai yang menjadi bukti kerajaan Hindu tertua di Indonesia.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gambar 5 -->
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="gambar.gajah mada.jpg" class="card-img-top" alt="Gajah Mada">
+                    <div class="card-body">
+                        <h5 class="card-title">Mahapatih Gajah Mada</h5>
+                        <p class="card-text">
+                            Tokoh terkenal dengan Sumpah Palapa yang berhasil mempersatukan Nusantara.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gambar 6 -->
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="Kerajaan.Sriwijaya.png" class="card-img-top" alt="Sriwijaya">
+                    <div class="card-body">
+                        <h5 class="card-title">Kerajaan Sriwijaya</h5>
+                        <p class="card-text">
+                            Kerajaan Buddha maritim yang menjadi pusat perdagangan dan pendidikan agama Buddha.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- Materi -->
+<section class="bg-light" id="materi">
+<div class="container">
+<h2>Materi Sejarah</h2>
+
+<div class="card">
+<div class="card-body">
+<h4>Kerajaan Majapahit</h4>
+<p>
+<!-- Materi -->
+<section class="bg-light" id="materi">
+<div class="container">
+
+<h2 class="text-center mb-4">Materi Pembelajaran</h2>
+
+<div class="accordion" id="materiAccordion">
+
+<!-- Materi 1 -->
+<div class="accordion-item">
+<h2 class="accordion-header">
+<button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#materi1">
+A. Masuknya Agama Hindu-Buddha ke Indonesia
+</button>
+</h2>
+
+<div id="materi1" class="accordion-collapse collapse show" data-bs-parent="#materiAccordion">
+<div class="accordion-body">
+
+<p>
+Agama Hindu dan Buddha masuk ke Indonesia sekitar abad ke-1 hingga abad ke-5 Masehi melalui jalur perdagangan internasional. Pedagang dari India datang ke Nusantara untuk berdagang rempah-rempah sekaligus membawa budaya, agama, bahasa, dan sistem pemerintahan.
+</p>
+
+<h5>Teori Masuknya Hindu-Buddha</h5>
+
+<ul>
+<li><b>Teori Brahmana</b><br>
+Agama Hindu dibawa oleh kaum Brahmana (pendeta) yang diundang oleh para penguasa di Nusantara.</li>
+
+<li><b>Teori Ksatria</b><br>
+Agama Hindu dibawa oleh para bangsawan atau prajurit India.</li>
+
+<li><b>Teori Waisya</b><br>
+Agama Hindu berkembang melalui para pedagang India.</li>
+
+<li><b>Teori Arus Balik</b><br>
+Penduduk Nusantara belajar agama ke India kemudian kembali menyebarkannya di Indonesia.</li>
+</ul>
+
+</div>
+</div>
+</div>
+
+<!-- Materi 2 -->
+<div class="accordion-item">
+<h2 class="accordion-header">
+<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#materi2">
+B. Perkembangan Kerajaan Hindu-Buddha di Indonesia
+</button>
+</h2>
+
+<div id="materi2" class="accordion-collapse collapse" data-bs-parent="#materiAccordion">
+<div class="accordion-body">
+
+<h5>1. Kerajaan Kutai</h5>
+<ul>
+<li>Kerajaan Hindu tertua di Indonesia.</li>
+<li>Terletak di Kalimantan Timur.</li>
+<li>Raja terkenal: Mulawarman.</li>
+<li>Peninggalan: Prasasti Yupa.</li>
+</ul>
+
+<h5>2. Kerajaan Tarumanegara</h5>
+<ul>
+<li>Terletak di Jawa Barat.</li>
+<li>Raja terkenal: Purnawarman.</li>
+<li>Peninggalan: Prasasti Ciaruteun.</li>
+</ul>
+
+<h5>3. Kerajaan Sriwijaya</h5>
+<ul>
+<li>Kerajaan Buddha terbesar di Sumatera.</li>
+<li>Pusat perdagangan dan pendidikan Buddha.</li>
+</ul>
+
+<h5>4. Kerajaan Mataram Kuno</h5>
+<ul>
+<li>Terletak di Jawa Tengah.</li>
+<li>Peninggalan: Candi Prambanan.</li>
+</ul>
+
+<h5>5. Kerajaan Kediri</h5>
+<ul>
+<li>Terkenal dalam bidang sastra.</li>
+<li>Karya terkenal: Bharatayudha.</li>
+</ul>
+
+<h5>6. Kerajaan Singasari</h5>
+<ul>
+<li>Didirikan oleh Ken Arok.</li>
+<li>Raja terkenal: Kertanegara.</li>
+</ul>
+
+<h5>7. Kerajaan Majapahit</h5>
+<ul>
+<li>Raja: Hayam Wuruk.</li>
+<li>Mahapatih: Gajah Mada.</li>
+<li>Mencapai puncak kejayaan di Nusantara.</li>
+</ul>
+
+</div>
+</div>
+</div>
+
+<!-- Materi 3 -->
+<div class="accordion-item">
+<h2 class="accordion-header">
+<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#materi3">
+C. Peninggalan Sejarah Kerajaan Hindu-Buddha
+</button>
+</h2>
+
+<div id="materi3" class="accordion-collapse collapse" data-bs-parent="#materiAccordion">
+<div class="accordion-body">
+
+<ul>
+<li><b>Candi</b>
+<ul>
+<li>Borobudur</li>
+<li>Prambanan</li>
+<li>Mendut</li>
+<li>Penataran</li>
+</ul>
+</li>
+
+<li><b>Prasasti</b>
+<ul>
+<li>Yupa</li>
+<li>Ciaruteun</li>
+<li>Tugu</li>
+<li>Nalanda</li>
+</ul>
+</li>
+
+<li><b>Kitab</b>
+<ul>
+<li>Negarakertagama</li>
+<li>Sutasoma</li>
+<li>Bharatayudha</li>
+</ul>
+</li>
+
+<li><b>Arca</b>
+<ul>
+<li>Arca Buddha</li>
+<li>Arca Siwa</li>
+<li>Arca Ganesha</li>
+</ul>
+</li>
+
+</ul>
+
+</div>
+</div>
+</div>
+
+<!-- Materi 4 -->
+<div class="accordion-item">
+<h2 class="accordion-header">
+<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#materi4">
+D. Pengaruh Kerajaan Hindu-Buddha terhadap Kehidupan Masyarakat
+</button>
+</h2>
+
+<div id="materi4" class="accordion-collapse collapse" data-bs-parent="#materiAccordion">
+<div class="accordion-body">
+
+<ul>
+<li><b>Bidang Pemerintahan</b>
+<p>Muncul sistem kerajaan dan pemerintahan yang lebih teratur.</p>
+</li>
+
+<li><b>Bidang Agama</b>
+<p>Berkembangnya agama Hindu dan Buddha serta budaya toleransi.</p>
+</li>
+
+<li><b>Bidang Sosial</b>
+<p>Terjadi akulturasi budaya India dan Nusantara.</p>
+</li>
+
+<li><b>Bidang Pendidikan</b>
+<p>Masyarakat mulai mengenal aksara Pallawa dan bahasa Sanskerta.</p>
+</li>
+
+<li><b>Bidang Ekonomi</b>
+<p>Perdagangan berkembang melalui jalur laut.</p>
+</li>
+
+<li><b>Bidang Seni dan Budaya</b>
+<p>Berkembang seni bangunan candi, sastra, arca, dan wayang.</p>
+</li>
+
+</ul>
+
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</section>
+</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- Timeline -->
+<section id="timeline">
+<div class="container">
+<h2>Timeline Peristiwa</h2>
+
+<ul class="list-group">
+<li class="list-group-item">1293 : Berdirinya Kerajaan Majapahit</li>
+<li class="list-group-item">1350 : Hayam Wuruk menjadi Raja</li>
+<li class="list-group-item">1364 : Wafatnya Gajah Mada</li>
+<li class="list-group-item">1478 : Runtuhnya Majapahit</li>
+</ul>
+
+</div>
+</section>
+
+<!-- Video -->
+<section class="bg-light" id="video">
+    <div class="container">
+        <h2>Video Pembelajaran</h2>
+
+        <div style="text-align: center; padding: 40px 20px; background: #fff0f7; border-radius: 20px; border: 2px dashed #ff69b4;">
+        <p style="font-size: 18px; color: #33d6c6; margin-bottom: 20px; font-weight: bold;">
+            Tonton Video di YouTube
+        </p>
+        <a href="https://youtu.be/cfPY4mmypwM?si=GO0JesSpTglr6cAl" target="_blank">
+            <button class="btn" style="background: #69c6ff; color: rgb(255, 255, 255); padding: 15px 40px; font-size: 20px;">
+                ▶ Buka Video Pembelajaran
+            </button>
+        </a>
+    </div>
+    </div>
+</section>
+
+<!-- Kuis -->
+<section id="kuis">
+<div class="container">
+
+<h2 class="mb-4">Kuis Interaktif</h2>
+
+<form id="quizForm">
+
+<!-- Soal 1 -->
+<div class="card p-3 mb-3">
+<h5>1. Siapa Mahapatih terkenal dari Kerajaan Majapahit?</h5>
+
+<div class="form-check">
+<input class="form-check-input" type="radio" name="q1" value="A">
+<label class="form-check-label">A. Gajah Mada</label>
+</div>
+
+<div class="form-check">
+<input class="form-check-input" type="radio" name="q1" value="B">
+<label class="form-check-label">B. Ken Arok</label>
+</div>
+
+<div class="form-check">
+<input class="form-check-input" type="radio" name="q1" value="C">
+<label class="form-check-label">C. Airlangga</label>
+</div>
+
+<div class="form-check">
+<input class="form-check-input" type="radio" name="q1" value="D">
+<label class="form-check-label">D. Sultan Agung</label>
+</div>
+</div>
+
+<!-- Soal 2 -->
+<div class="card p-3 mb-3">
+<h5>2. Kerajaan Hindu tertua di Indonesia adalah....</h5>
+
+<div class="form-check">
+<input class="form-check-input" type="radio" name="q2" value="A">
+<label class="form-check-label">A. Kutai</label>
+</div>
+
+<div class="form-check">
+<input class="form-check-input" type="radio" name="q2" value="B">
+<label class="form-check-label">B. Majapahit</label>
+</div>
+
+<div class="form-check">
+<input class="form-check-input" type="radio" name="q2" value="C">
+<label class="form-check-label">C. Sriwijaya</label>
+</div>
+
+<div class="form-check">
+<input class="form-check-input" type="radio" name="q2" value="D">
+<label class="form-check-label">D. Singasari</label>
+</div>
+</div>
+
+<!-- Soal 3 -->
+<div class="card p-3 mb-3">
+<h5>3. Candi Borobudur merupakan peninggalan agama....</h5>
+
+<div class="form-check">
+<input class="form-check-input" type="radio" name="q3" value="A">
+<label class="form-check-label">A. Hindu</label>
+</div>
+
+<div class="form-check">
+<input class="form-check-input" type="radio" name="q3" value="B">
+<label class="form-check-label">B. Buddha</label>
+</div>
+
+<div class="form-check">
+<input class="form-check-input" type="radio" name="q3" value="C">
+<label class="form-check-label">C. Islam</label>
+</div>
+
+<div class="form-check">
+<input class="form-check-input" type="radio" name="q3" value="D">
+<label class="form-check-label">D. Konghucu</label>
+</div>
+</div>
+
+<!-- Soal 4 -->
+<div class="card p-3 mb-3">
+<h5>4. Raja terkenal dari Kerajaan Kutai adalah....</h5>
+
+<div class="form-check">
+<input class="form-check-input" type="radio" name="q4" value="A">
+<label class="form-check-label">A. Purnawarman</label>
+</div>
+
+<div class="form-check">
+<input class="form-check-input" type="radio" name="q4" value="B">
+<label class="form-check-label">B. Hayam Wuruk</label>
+</div>
+
+<div class="form-check">
+<input class="form-check-input" type="radio" name="q4" value="C">
+<label class="form-check-label">C. Mulawarman</label>
+</div>
+
+<div class="form-check">
+<input class="form-check-input" type="radio" name="q4" value="D">
+<label class="form-check-label">D. Airlangga</label>
+</div>
+</div>
+
+<!-- Soal 5 -->
+<div class="card p-3 mb-3">
+<h5>5. Kerajaan Buddha maritim terbesar di Indonesia adalah....</h5>
+
+<div class="form-check">
+<input class="form-check-input" type="radio" name="q5" value="A">
+<label class="form-check-label">A. Kediri</label>
+</div>
+
+<div class="form-check">
+<input class="form-check-input" type="radio" name="q5" value="B">
+<label class="form-check-label">B. Sriwijaya</label>
+</div>
+
+<div class="form-check">
+<input class="form-check-input" type="radio" name="q5" value="C">
+<label class="form-check-label">C. Kutai</label>
+</div>
+
+<div class="form-check">
+<input class="form-check-input" type="radio" name="q5" value="D">
+<label class="form-check-label">D. Tarumanegara</label>
+</div>
+</div>
+
+<!-- Soal 6 -->
+<div class="card p-3 mb-3">
+<h5>6. Siapa raja yang membawa Majapahit mencapai puncak kejayaan?</h5>
+
+<div class="form-check">
+<input class="form-check-input" type="radio" name="q6" value="A">
+<label class="form-check-label">A. Ken Arok</label>
+</div>
+
+<div class="form-check">
+<input class="form-check-input" type="radio" name="q6" value="B">
+<label class="form-check-label">B. Hayam Wuruk</label>
+</div>
+
+<div class="form-check">
+<input class="form-check-input" type="radio" name="q6" value="C">
+<label class="form-check-label">C. Mulawarman</label>
+</div>
+
+<div class="form-check">
+<input class="form-check-input" type="radio" name="q6" value="D">
+<label class="form-check-label">D. Balaputradewa</label>
+</div>
+</div>
+
+<button type="button" class="btn btn-success" onclick="cekNilai()">
+Lihat Hasil
+</button>
+
+<h3 class="mt-4" id="hasil"></h3>
+
+</form>
+
+</div>
+</section>
+
+<!-- Profil -->
+<section class="bg-light" id="profil">
+<div class="container">
+
+<h2>Profil Pengembang</h2>
+
+<table class="table">
+<tr>
+<th>Nama</th>
+<td>Yusran</td>
+</tr>
+
+<tr>
+<th>Program Studi</th>
+<td>Pendidikan Teknologi Informasi</td>
+</tr>
+
+<tr>
+<th>Universitas</th>
+<td>Universitas Muhammadiyah Kendari</td>
+</tr>
+
+</table>
+
+</div>
+</section>
+
+<footer>
+<p>© 2026 Website Pembelajaran Sejarah</p>
+</footer>
+
+<script>
+
+function cekNilai(){
+
+let skor = 0;
+
+const kunci = {
+q1:"A",
+q2:"A",
+q3:"B",
+q4:"C",
+q5:"B",
+q6:"B"
+};
+
+for(let soal in kunci){
+
+let jawaban = document.querySelector('input[name="'+soal+'"]:checked');
+
+if(jawaban && jawaban.value===kunci[soal]){
+skor++;
+}
+
+}
+
+let nilai = skor * 100 / 6;
+
+let hasil = document.getElementById("hasil");
+
+hasil.innerHTML = `
+<h4>Skor Anda : ${skor} dari 6</h4>
+<h4>Nilai : ${nilai.toFixed(0)}</h4>
+`;
+
+if(nilai >= 80){
+hasil.innerHTML += "<p class='text-success fw-bold'>🎉 Sangat Baik!</p>";
+}
+else if(nilai >= 60){
+hasil.innerHTML += "<p class='text-primary fw-bold'>👍 Baik, terus belajar.</p>";
+}
+else{
+hasil.innerHTML += "<p class='text-danger fw-bold'>📚 Masih perlu belajar lagi.</p>";
+}
+
+}
+
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html> 
